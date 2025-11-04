@@ -51,7 +51,7 @@ h2 {
 .form_input input:focus{
     border-color: #008060;
 }
-.form_input input:hover{
+.form_input input:hover {
     border-color: #008060;
     background-color: #f3faf6;
 }
@@ -61,6 +61,9 @@ h2 {
     display: flex;
     flex-direction: column;
     margin-top: 10px;
+}
+.email_box input:hover{
+    border-color: #008060;
 }
 .email_box input:focus{
         border-color: #008060;
@@ -127,6 +130,9 @@ input[type="radio"] {
 }
 .message_box textarea:focus{
         border-color: #008060;
+}
+.message_box textarea:hover{
+    border-color: #008060;
 }
 input[type="checkbox"] {
   accent-color: #008060;
